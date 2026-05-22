@@ -1,0 +1,54 @@
+# Job Tracker
+
+A modern PHP MVC web application for tracking and managing job applications throughout the job search process.
+
+## Features
+
+- Create, edit and delete job applications
+- Search by company name or job title
+- Filter applications by status
+- Dashboard statistics overview
+- Notes management for each application
+- Dark mode support
+- Responsive Bootstrap 5 user interface
+- Delete confirmation modal
+
+## Technologies Used
+
+- PHP
+- MySQL
+- PDO
+- Bootstrap 5
+- JavaScript
+- HTML5 & CSS3
+- MVC Architecture
+
+## Project Structure
+
+```
+Job-Tracker/
+├── config/
+├── controllers/
+├── models/
+├── views/
+├── public/
+│   ├── css/
+│   └── js/
+└── index.php
+```
+
+## Installation
+
+1. Clone the repository
+2. Import the database into MySQL
+3. Configure database credentials in `config/Database.php`
+4. Start Apache and MySQL in XAMPP
+5. Open the application in your browser
+
+## Future Improvements
+
+- JWT Authentication
+- Activity Logging
+- Advanced Analytics Dashboard
+- User Accounts
+- API Integration

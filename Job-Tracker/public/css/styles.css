@@ -1,0 +1,277 @@
+/* =========================
+   GLOBAL
+========================= */
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #f5f7fb;
+}
+
+/* =========================
+   CARDS
+========================= */
+
+.card {
+    border-radius: 14px;
+    border: none;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+/* Only stats cards animate */
+
+.stats-card {
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+    cursor: pointer;
+}
+
+.stats-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+/* =========================
+   TABLE
+========================= */
+
+.table-hover tbody tr:hover {
+    background-color: transparent !important;
+}
+
+.table tbody tr:hover {
+    background-color: #f8f9fb;
+}
+
+/* =========================
+   BUTTONS
+========================= */
+
+.btn {
+    border-radius: 8px;
+    font-weight: 500;
+}
+
+.btn:hover {
+    transform: none;
+    box-shadow: none;
+}
+
+/* =========================
+   NAVBAR
+========================= */
+
+.navbar {
+    background-color: #111 !important;
+}
+
+/* =========================
+   TEXT
+========================= */
+
+.text-muted {
+    color: #6c757d !important;
+}
+
+/* =========================
+   BADGES
+========================= */
+
+.badge {
+    font-weight: 500;
+    padding: 6px 10px;
+    border-radius: 6px;
+}
+
+/* =========================
+   SEARCH HIGHLIGHT
+========================= */
+
+mark {
+    background-color: #ffe066;
+    border-radius: 4px;
+    padding: 2px 4px;
+}
+
+/* =========================
+   NOTES POPOVER
+========================= */
+
+.popover {
+    border-radius: 10px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* =========================
+   DARK MODE
+========================= */
+
+body.dark-mode {
+    background-color: #111827 !important;
+    color: #e5e7eb;
+}
+
+/* Headings */
+
+body.dark-mode .dashboard-title,
+body.dark-mode h1,
+body.dark-mode h2,
+body.dark-mode h3,
+body.dark-mode h4,
+body.dark-mode h5,
+body.dark-mode h6 {
+    color: #f8fafc;
+}
+
+/* Containers */
+
+body.dark-mode .container,
+body.dark-mode .container-lg,
+body.dark-mode .container-fluid {
+    background-color: transparent !important;
+}
+
+/* Cards */
+
+body.dark-mode .search-card,
+body.dark-mode .jobs-card,
+body.dark-mode .stats-card,
+body.dark-mode .card,
+body.dark-mode .card-body {
+    background-color: #1e293b !important;
+    color: #e2e8f0;
+}
+
+/* Navbar */
+
+body.dark-mode .navbar {
+    background-color: #020617 !important;
+}
+
+/* Forms */
+
+body.dark-mode .form-control,
+body.dark-mode .form-select,
+body.dark-mode textarea {
+    background-color: #0f172a;
+    color: #f8fafc;
+    border-color: #334155;
+}
+
+body.dark-mode .form-control::placeholder {
+    color: #94a3b8;
+}
+
+body.dark-mode label {
+    color: #cbd5e1;
+}
+
+/* Tables */
+
+body.dark-mode .table {
+    color: #e2e8f0;
+}
+
+body.dark-mode .table th {
+    background-color: #0f172a !important;
+    color: #f8fafc !important;
+    border-color: #334155 !important;
+}
+
+body.dark-mode .table td {
+    background-color: #1e293b !important;
+    color: #e2e8f0 !important;
+    border-color: #334155 !important;
+}
+
+body.dark-mode .table tbody tr:hover td {
+    background-color: #334155 !important;
+}
+
+/* Buttons */
+
+body.dark-mode .btn-success {
+    background-color: #166534;
+    border-color: #166534;
+}
+
+body.dark-mode .btn-success:hover {
+    background-color: #15803d;
+    border-color: #15803d;
+}
+
+/* Muted text */
+
+body.dark-mode .text-muted {
+    color: #94a3b8 !important;
+}
+
+/* Popovers */
+
+body.dark-mode .popover {
+    background-color: #1e293b;
+    color: #e2e8f0;
+    border-color: #334155;
+}
+
+/* Theme Toggle */
+
+#themeToggle {
+    min-width: 56px;
+    height: 44px;
+
+    border-radius: 16px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 0 14px;
+
+    border: 1px solid rgba(255,255,255,0.12);
+    background: rgba(255,255,255,0.04);
+}
+
+#themeToggle:hover {
+    background: rgba(255,255,255,0.08);
+}
+
+/* Light mode moon */
+#themeIcon.fa-moon {
+    color: #94a3b8;
+}
+
+/* Dark mode sun */
+#themeIcon.fa-sun {
+    color: #fbbf24;
+}
+
+.success-toast {
+    position: fixed;
+    top: 80px;
+    right: 25px;
+
+    background: #16a34a;
+    color: white;
+
+    padding: 14px 18px;
+    border-radius: 12px;
+
+    font-weight: 500;
+
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+
+    z-index: 9999;
+
+    animation: slideIn 0.3s ease;
+}
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateX(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
